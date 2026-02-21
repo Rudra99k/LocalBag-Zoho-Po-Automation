@@ -1,0 +1,34 @@
+{
+    "bills": [
+        {
+            "vendor_name": "Punjab Dairy",
+            "bill_number": "PD-001",
+            "bill_date": "2026-02-19",
+            "items": [
+                {"item_name": "Milk 1L",    "quantity": 5,  "price": 60},
+                {"item_name": "Butter 500g","quantity": 2,  "price": 250},
+                {"item_name": "Candy 10",   "quantity": 10, "price": 10},
+                {"item_name": "Coke 40",    "quantity": 3,  "price": 40}
+            ]
+        },
+        {
+            "vendor_name": "Sindhi Namkeen",
+            "bill_number": "SN-001",
+            "bill_date": "2026-02-19",
+            "items": [
+                {"item_name": "Bhujia Sev", "quantity": 5, "price": 80},
+                {"item_name": "Namkeen Mix","quantity": 2, "price": 100}
+            ]
+        },
+        {
+            "vendor_name": "Green Kisan Mandi",
+            "bill_number": "GK-001",
+            "bill_date": "2026-02-19",
+            "items": [
+                {"item_name": "Tamatar", "quantity": 5,  "price": 40, "category": "Vegetable"},
+                {"item_name": "Aloo",    "quantity": 10, "price": 30, "category": "Vegetable"},
+                {"item_name": "Atta",    "quantity": 1,  "price": 200,"category": "Atta"}
+            ]
+        }
+    ]
+}
